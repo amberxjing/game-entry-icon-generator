@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local scratch outputs from grid slicing or image generation.
+icons_out/
+tmp/
+temp/
+generated/
+generated_outputs/
+*_scratch/
+

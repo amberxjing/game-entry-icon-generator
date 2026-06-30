@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Entry Icon Generator"
+  short_description: "Simple game icons from batch grids"
+  default_prompt: "Use $game-entry-icon-generator to create a simple, consistent set of game-styled king-kong entry PNG icons from my game reference and entry labels, preferably as a batch grid that is sliced into individual files."
